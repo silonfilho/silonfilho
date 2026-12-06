@@ -1,10 +1,19 @@
 # Olá, eu sou Silon Filho! 👋
 
-### Desenvolvedor Web | Tecnologia e Inovação
+### Desenvolvedor Web | Análise e Desenvolvimento de Sistemas
 
-Sou um jovem desenvolvedor de Goiana, Pernambuco, interessado em tecnologia, programação e desenvolvimento de soluções digitais.
+Sou um jovem desenvolvedor de Goiana, Pernambuco, apaixonado por tecnologia, programação e criação de soluções digitais.
 
-Concluinte do Ensino Médio pelo SESI Goiana em 2026, busco transformar ideias e necessidades reais em projetos digitais funcionais, acessíveis e visualmente organizados.
+Atualmente, sou concluinte do Ensino Médio pelo SESI Goiana e do curso de Análise e Desenvolvimento de Sistemas pelo SENAI, com conclusão prevista para dezembro de 2026.
+
+Busco transformar ideias e necessidades reais em soluções digitais funcionais, intuitivas e visualmente organizadas.
+
+## 🎓 Formação acadêmica
+
+| Instituição | Formação | Conclusão |
+|---|---|---|
+| SESI | Ensino Médio | 2026 |
+| SENAI | Análise e Desenvolvimento de Sistemas | 2026 |
 
 ## 🚀 Projetos em destaque
 
@@ -16,25 +25,27 @@ Concluinte do Ensino Médio pelo SESI Goiana em 2026, busco transformar ideias e
 
 ## 💻 Áreas de interesse
 
-- Desenvolvimento web
-- Desenvolvimento front-end
-- Design de interfaces (UI/UX)
-- Programação e lógica
-- Tecnologia aplicada a pequenos negócios
-- Criação de soluções digitais personalizadas
+- Análise e desenvolvimento de sistemas;
+- Desenvolvimento web;
+- Desenvolvimento front-end;
+- Design de interfaces (UI/UX);
+- Lógica de programação;
+- Tecnologia aplicada a negócios;
+- Desenvolvimento de soluções digitais personalizadas.
 
 ## 🎯 Objetivos profissionais
 
-- Aprimorar meus conhecimentos em programação;
-- Desenvolver projetos para clientes e empresas;
-- Construir soluções digitais que atendam a necessidades reais;
-- Ampliar minha experiência profissional na área de tecnologia.
+- Evoluir continuamente como desenvolvedor;
+- Construir soluções digitais para pessoas e empresas;
+- Aplicar conhecimentos técnicos em projetos reais;
+- Conquistar novas experiências profissionais;
+- Contribuir para a transformação digital de pequenos negócios.
 
-## 📍 Sobre mim
+## 📍 Informações adicionais
 
-- Goiana, Pernambuco — Brasil
-- Formação escolar: SESI Goiana
-- Disponível para novos projetos e oportunidades.
+- Localização: Goiana, Pernambuco — Brasil;
+- Disponível para novos projetos e oportunidades profissionais;
+- Em constante aprendizado e evolução na área de tecnologia.
 
 ---
 
